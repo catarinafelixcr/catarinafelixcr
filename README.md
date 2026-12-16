@@ -17,7 +17,7 @@
 ### a little bit about me 🧚🧚🧚🧚
 
 
-I have finished master's in AI and Data Science at the University of Coimbra, and now I'm looking for my first full-time role. I'm not locked into a specific job title (data science, analytics, ML or LLM applications) as long as I get to work on data and build useful things.
+I finished my master's in AI and Data Science at the University of Coimbra, and now I'm looking for my first full-time role. I'm not locked into a specific job title (data science, analytics, ML or LLM applications) as long as I get to work on data and build useful things.
 
 Currently: open to work, open to relocating, open to coffee chats about anything data-related
 
@@ -45,21 +45,4 @@ Currently: open to work, open to relocating, open to coffee chats about anything
 
 **data & ML:** `Python` · `SQL` · `Pandas` · `NumPy` · `Scikit-learn` · `PyTorch` · `Matplotlib` · `Seaborn` · `Plotly`
 
-**LLMs & engineering (learnniing):** `LLM APIs (Gemini)` · `RAG` · `Embeddings` · `Prompt engineering` · `Pydantic` · `PyTest` · `Streamlit` · `Git`
-
----
-
-### github, in numbers
-
-<p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=catarinafelixcr&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true"/>
-  <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=catarinafelixcr&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=catarinafelixcr&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=catarinafelixcr&theme=tokyo-night&hide_border=true" alt="activity graph"/>
-</p>
+**LLMs & engineering (learning):** `LLM APIs (Gemini)` · `RAG` · `Embeddings` · `Prompt engineering` · `Pydantic` · `PyTest` · `Streamlit` · `Git`
