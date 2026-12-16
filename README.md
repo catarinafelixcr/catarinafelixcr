@@ -17,9 +17,9 @@
 ### a little bit about me 🧚🧚🧚🧚
 
 
-I have finished my master's in AI and Data Science at the University of Coimbra, and now I'm looking for my first full-time role. I'm not locked into a specific job title (data science, analytics, ML or LLM applications) as long as I get to work on real-world data and build useful things.
+I have finished master's in AI and Data Science at the University of Coimbra, and now I'm looking for my first full-time role. I'm not locked into a specific job title (data science, analytics, ML or LLM applications) as long as I get to work on data and build useful things.
 
-Currently: open to work, open to relocating, open to coffee chats about anything data-related ☕
+Currently: open to work, open to relocating, open to coffee chats about anything data-related
 
 ---
 
