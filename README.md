@@ -16,7 +16,7 @@
 
 ### a bit about me
 
-I just finished my Master's in AI and Data Science at the University of Coimbra, and now I'm looking for my first full-time role. I'm not locked into a specific job title (data science, analytics, ML or LLM applications) as long as I get to work on real-world data and build useful things.
+I have finished my master's in AI and Data Science at the University of Coimbra, and now I'm looking for my first full-time role. I'm not locked into a specific job title (data science, analytics, ML or LLM applications) as long as I get to work on real-world data and build useful things.
 
 I like the whole process: the messy CSV nobody wants to touch, the model that almost works, the chart that finally makes someone go "oh, *now* I get it." Wildfires, medicine leaflets, education platforms, whatever: if there's data in it, I'm interested.
 
